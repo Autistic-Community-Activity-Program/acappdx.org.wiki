@@ -1,5 +1,3 @@
-# Hosting Setup
-
 ## Current Setup
 
 Our application is hosted on Fly.io. Here is a breakdown of our current resources:
