@@ -14,4 +14,4 @@ We are utilizing the following tools for logs and auditing:
 - [Fly.io](https://fly.io/)
 - [Sentry.io](https://sentry.io/)
 - [Grafana](https://grafana.com/)
-- [LiveDashboard](https://admin.acappdex.org/dashboard)
+- [LiveDashboard](https://admin.acappdx.org/dashboard)
