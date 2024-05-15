@@ -11,5 +11,5 @@ Our application is hosted on Fly.io. Here is a breakdown of our current resource
 
 - [Fly.io](https://fly.io/)
 
-The vm's for the phoenix machines are built using Docker files. 
+The vm's for the phoenix machines are built using Docker files.   
 https://github.com/Autistic-Community-Activity-Program/admin/blob/main/Dockerfile
